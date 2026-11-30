@@ -25,3 +25,11 @@ tools/
 
 # Workspaces temporários do Defects4J
 /tmp/defects4j-smoke/
+
+# Artefatos locais de execução
+logs/
+data/raw/experiment/
+data/raw/defects4j/baseline-logs/
+data/raw/defects4j/eligibility-backup.csv
+data/raw/pilot/*.log
+data/raw/pilot/*.xml

@@ -1,0 +1,9 @@
+project,bug_id,tool,signature,start,end,message
+Lang,23,SpotBugs,EQ_DOESNT_OVERRIDE_EQUALS | org.apache.commons.lang3.text.ExtendedMessageFormat | ExtendedMessageFormat.java,91,503,
+Jsoup,45,SpotBugs,RpC_REPEATED_CONDITIONAL_TEST | org.jsoup.parser.HtmlTreeBuilder | HtmlTreeBuilder.java,14,700,
+Jsoup,32,SpotBugs,MC_OVERRIDABLE_METHOD_CALL_IN_CLONE | org.jsoup.nodes.Element | Element.java,24,1139,
+Gson,6,SpotBugs,RCN_REDUNDANT_NULLCHECK_OF_NONNULL_VALUE | com.google.gson.internal.bind.ReflectiveTypeAdapterFactory | ReflectiveTypeAdapterFactory.java,54,173,
+Gson,4,PMD,AvoidLiteralsInIfCondition | com.google.gson.stream | JsonReader | doPeek,574,574,Avoid using literals such as 1 in if statements
+Gson,4,PMD,AvoidLiteralsInIfCondition | com.google.gson.stream | JsonReader | doPeek,585,585,Avoid using literals such as 1 in if statements
+Gson,2,SpotBugs,EI_EXPOSE_REP | com.google.gson.internal.bind.TypeAdapters$31 | TypeAdapters.java,826,837,
+Gson,10,SpotBugs,DLS_DEAD_LOCAL_STORE | com.google.gson.internal.bind.ReflectiveTypeAdapterFactory | ReflectiveTypeAdapterFactory.java,56,176,
